@@ -1,0 +1,36 @@
+<div
+  class="panel {% if forloop.first %}active{% endif %}"
+  data-panel-id="{{ block.id }}"
+  {% for panel_block in section.blocks %}
+    {% if panel_block.type == 'image' and panel_block.settings.image %}
+      style="background-image: url('{{ panel_block.settings.image | img_url: 'master' }}');"
+    {% endif %}
+  {% endfor %}
+>
+  <h3>{{ block.settings.panel_title }}</h3>
+</div>
+{% schema %}
+{
+  "name": "Expandable Card Panel",
+  "settings": [
+    
+  ],
+  "blocks": [   
+    {
+      "type": "text"
+    },
+    {
+      "type": "image"
+    },
+    {
+      "type": "@theme"
+    },
+  ],
+  "presets": [
+    {
+      "name": "Expandable Card Panel",
+      "category": "Custom Sections",
+    }
+  ]
+}
+{% endschema %}
