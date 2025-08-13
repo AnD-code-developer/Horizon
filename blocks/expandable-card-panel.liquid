@@ -1,6 +1,5 @@
 <div
-  class="panel {% if forloop.first %}active{% endif %}"
-  data-panel-id="{{ block.id }}"
+  class="panel"
   {% for panel_block in section.blocks %}
     {% if panel_block.type == 'image' and panel_block.settings.image %}
       style="background-image: url('{{ panel_block.settings.image | img_url: 'master' }}');"
