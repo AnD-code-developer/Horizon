@@ -9,133 +9,61 @@
  */
 {
   "sections": {
-    "an_expandable_card_ex67ey": {
+    "expandable_card_QyFcEK": {
       "type": "expandable-card",
       "blocks": {
-        "expandable_card_wgnQeT": {
-          "type": "expandable-card",
+        "expandable_card_panel_AakMQw": {
+          "type": "expandable-card-panel",
           "name": "Expandable Card Panel",
-          "settings": {},
-          "blocks": {
-            "text_gqjFXJ": {
-              "type": "text",
-              "name": "t:names.heading",
-              "settings": {
-                "text": "<h2>New arrivals</h2>",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "rte",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "image_CNpczE": {
-              "type": "image",
-              "name": "t:names.image",
-              "settings": {
-                "image": "shopify://shop_images/beach.png",
-                "link": "",
-                "image_ratio": "adapt",
-                "width": "fill",
-                "custom_width": 100,
-                "width_mobile": "fill",
-                "custom_width_mobile": 100,
-                "height": "fit",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            }
+          "settings": {
+            "panel_image": "shopify://shop_images/beach.png",
+            "panel_title": "Beach"
           },
-          "block_order": [
-            "text_gqjFXJ",
-            "image_CNpczE"
-          ]
+          "blocks": {}
         },
-        "expandable_card_6NRw8B": {
-          "type": "expandable-card",
+        "expandable_card_panel_eTFpe4": {
+          "type": "expandable-card-panel",
           "name": "Expandable Card Panel",
-          "settings": {},
-          "blocks": {
-            "text_mgHExx": {
-              "type": "text",
-              "name": "t:names.heading",
-              "settings": {
-                "text": "<h2>New arrivals</h2>",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "rte",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "image_yC4mRx": {
-              "type": "image",
-              "name": "t:names.image",
-              "settings": {
-                "image": "shopify://shop_images/farm.png",
-                "link": "",
-                "image_ratio": "adapt",
-                "width": "fill",
-                "custom_width": 100,
-                "width_mobile": "fill",
-                "custom_width_mobile": 100,
-                "height": "fit",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            }
+          "settings": {
+            "panel_image": "shopify://shop_images/farm.png",
+            "panel_title": "Farm"
           },
-          "block_order": [
-            "text_mgHExx",
-            "image_yC4mRx"
-          ]
+          "blocks": {}
+        },
+        "expandable_card_panel_DCkqje": {
+          "type": "expandable-card-panel",
+          "name": "Expandable Card Panel",
+          "settings": {
+            "panel_image": "shopify://shop_images/beach.png",
+            "panel_title": "Beach"
+          },
+          "blocks": {}
+        },
+        "expandable_card_panel_zcVB3T": {
+          "type": "expandable-card-panel",
+          "name": "Expandable Card Panel",
+          "settings": {
+            "panel_image": "shopify://shop_images/farm.png",
+            "panel_title": "Farm"
+          },
+          "blocks": {}
+        },
+        "expandable_card_panel_yp6Yih": {
+          "type": "expandable-card-panel",
+          "name": "Expandable Card Panel",
+          "settings": {
+            "panel_image": "shopify://shop_images/beach.png",
+            "panel_title": "Beach"
+          },
+          "blocks": {}
         }
       },
       "block_order": [
-        "expandable_card_wgnQeT",
-        "expandable_card_6NRw8B"
+        "expandable_card_panel_AakMQw",
+        "expandable_card_panel_eTFpe4",
+        "expandable_card_panel_DCkqje",
+        "expandable_card_panel_zcVB3T",
+        "expandable_card_panel_yp6Yih"
       ],
       "name": "Expandable Card",
       "settings": {
@@ -145,6 +73,6 @@
     }
   },
   "order": [
-    "an_expandable_card_ex67ey"
+    "expandable_card_QyFcEK"
   ]
 }

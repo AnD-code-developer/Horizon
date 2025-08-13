@@ -16,22 +16,24 @@
     .expandable-card-{{ section.id }} p {
       margin-top: 0;
     }
-
-    .expandable-card-{{ section.id }} .panel {
+    .expandable-card-{{ section.id }} .shopify-block {
+      width: 100%;
+      position: relative;
+      transition: flex 0.7s ease-in;
+      flex: 0.5;
+      margin: 10px;
+      cursor: pointer;      
+    }
+    .expandable-card-{{ section.id }} .shopify-block .panel {
       background-size: cover;
       background-position: center;
       background-repeat: no-repeat;
-      height: 80vh;
+      height: 80vh;      
       border-radius: 50px;
-      color: #fff;
-      cursor: pointer;
-      flex: 0.5;
-      margin: 10px;
-      position: relative;
-      transition: flex 0.7s ease-in;
+      color: #fff;  
     }
 
-    .expandable-card-{{ section.id }} .panel h3 {
+    .expandable-card-{{ section.id }} .shopify-block h3 {
       font-size: 30px;
       position: absolute;
       bottom: 20px;
@@ -42,13 +44,14 @@
       font-weight: 600;
     }
 
-    .expandable-card-{{ section.id }} .panel.active {
+    .expandable-card-{{ section.id }} .shopify-block.active {
       flex: 5;
     }
 
-    .expandable-card-{{ section.id }} .panel.active h3 {
+    .expandable-card-{{ section.id }} .shopify-block.active h3 {
       opacity: 1;
       transition: opacity 0.3s ease-in 0.4s;
+      z-index: 9;
     }
 
     @media (max-width: 480px) {
@@ -56,8 +59,8 @@
         width: 100vw;
       }
 
-      .expandable-card-{{ section.id }} .panel:nth-of-type(4),
-      .expandable-card-{{ section.id }} .panel:nth-of-type(5) {
+      .expandable-card-{{ section.id }} .container .shopify-block:nth-of-type(4),
+      .expandable-card-{{ section.id }} .container .shopify-block:nth-of-type(5) {
         display: none;
       }
     }
@@ -73,19 +76,19 @@
   </div>
 </div>
 
-
 <script>
-  document.addEventListener('DOMContentLoaded', function() {
+  document.addEventListener('DOMContentLoaded', function () {
+    const firstPanel = document.querySelector('.expandable-card-{{ section.id }} .container > .shopify-block').classList.add('active');
     const panels = document.querySelectorAll('.expandable-card-{{ section.id }} .container > .shopify-block');
-    
-    panels.forEach(panel => {
-      panel.addEventListener('click', function() {
-        panels.forEach(p => p.classList.remove('active'));
+
+    panels.forEach((panel) => {
+      panel.addEventListener('click', function () {
+        panels.forEach((p) => p.classList.remove('active'));
         this.classList.add('active');
       });
     });
   });
-  </script>
+</script>
 {% schema %}
 {
   "name": "Expandable Card",
@@ -103,15 +106,15 @@
       "default": "This is the expandable card content."
     }
   ],
-  "blocks": [   
+  "blocks": [
     {
-      "type": "expandable-card",
+      "type": "expandable-card-panel"
     }
   ],
   "presets": [
     {
       "name": "Expandable Card",
-      "category": "Custom Sections",
+      "category": "Custom Sections"
     }
   ]
 }
